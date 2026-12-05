@@ -1,0 +1,32 @@
+export const services = [
+  ['Feasibility and site advice', 'Before you buy land or commit money.', 'A written view of what the plot can hold, the main risks and the next steps.', 'Plot size, location, any survey or title documents.'],
+  ['Home design', 'New houses, from first sketch to construction drawings.', 'Concept, developed design, approval drawings and construction details.', 'How you live, who lives with you and what you can spend.'],
+  ['Public and commercial buildings', 'Classrooms, clinics, shops, offices and shared spaces.', 'Layouts planned around users, staff, services and safe movement.', 'Expected numbers of users, activities and operating hours.'],
+  ['Renovation and extension', 'When the building you have needs to do more.', 'A record of what exists, options to change it and drawings for the chosen one.', 'Any old drawings, photos and a list of what is not working.'],
+  ['Approval drawings', 'Preparing a submission for your planning authority.', 'A coordinated drawing set and help answering the authority’s questions.', 'Land documents and the survey plan.'],
+  ['Site supervision', 'So the building matches the drawings.', 'Planned site visits, written reports and a list of items to correct.', 'The contractor’s programme and access to the site.'],
+]
+export const stages = [
+  ['Brief and feasibility', 'We agree what the building must do, look at the site and test whether the idea fits.', 'Tell us how you will use it and share your land documents.', 'A written brief and feasibility notes.'],
+  ['Concept design', 'We draw two or three loose options for layout, form and climate.', 'Choose a direction and argue with it.', 'Sketch plans, simple 3D views and an outline of space.'],
+  ['Developed design', 'The chosen option is measured and coordinated with structure and services.', 'Approve rooms, materials and any changes before detail begins.', 'Plans, sections, elevations and material notes.'],
+  ['Planning approval', 'We assemble the drawings for submission to the relevant planning authority.', 'Provide documents and pay the authority’s fees.', 'The submission set and a record of its status.'],
+  ['Construction drawings', 'Details the builder can price and build from.', 'Appoint a contractor, with our comments on the quotes if you want them.', 'Detailed drawings and schedules.'],
+  ['Construction visits', 'We visit at agreed points and compare the work with the drawings.', 'Keep decisions and payments moving.', 'Visit reports with photographs.'],
+  ['Handover', 'A room by room check, a list of defects and a follow-up.', 'Report problems as you notice them.', 'Final drawings and a care guide.'],
+]
+export const faqs = [
+  ['How much will design cost?', 'It depends on the building, the site and how much of the process you want us to handle. We give a written fee proposal after the first conversation and brief, before any paid work starts.'],
+  ['Do I need approval before building?', 'In Nigeria, building plan approval from the relevant planning authority is generally required before construction starts. Requirements differ by location, so we confirm them for your site.'],
+  ['Can you work from a drawing I already have?', 'We can review it. Whether we can develop or submit it depends on who prepared it, its condition and the permissions that come with it.'],
+  ['Do you build as well as design?', 'This studio’s service is design and site supervision. Your contractor builds, under a separate agreement with you.'],
+  ['What should I bring to the first meeting?', 'Your plot size and location, any survey or title documents, photos of the site, a list of rooms and an honest budget range.'],
+]
+export const projects = [
+  { id: 'veranda-house', model: 'house', name: 'Veranda house', type: 'Homes', brief: 'A compact family home that stays comfortable through hot afternoons and heavy rain.', challenge: 'Deep plans trap heat, and exposed windows take both sun and driving rain.', response: ['A shallow plan, so rooms can be opened on facing walls', 'A deep pitched roof covering the veranda and windows', 'Floor raised above splash and surface water', 'Roof water led to a storage tank'],
+    rooms: [['Bedroom 1', 20, 20, 210, 200, 'On one end, with openings on two sides.'], ['Living and dining', 230, 20, 260, 300, 'The shared room sits in the middle and opens straight onto the veranda.'], ['Bedroom 2', 490, 20, 210, 200, 'Separated from the first bedroom by the living space.'], ['Bath', 20, 220, 210, 100, 'High openings help it dry.'], ['Kitchen', 490, 220, 210, 100, 'At the end, so cooking heat can leave directly.'], ['Veranda', 20, 320, 680, 140, 'Deep, covered and open: usable while it rains.', 1]] },
+  { id: 'classroom-block', model: 'school', name: 'Classroom block', type: 'Learning', brief: 'Three classrooms that can be taught in comfortably without relying on fans or lamps in daytime.', challenge: 'Crowded rooms overheat quickly, and rain interrupts movement between classes.', response: ['One room deep, with openings on both long walls', 'A covered walkway that doubles as overflow space', 'Gaps between rooms to let wind through', 'A rain garden to slow roof water'],
+    rooms: [['Class A', 20, 60, 220, 250, 'Windows on both long walls.'], ['Class B', 250, 60, 220, 250, 'A gap on each side lets wind reach the middle room.'], ['Class C', 480, 60, 220, 250, 'Furthest from the road, for the youngest pupils.'], ['Walkway', 20, 310, 680, 80, 'Covered, so pupils can move in heavy rain.', 1], ['Rain garden', 20, 390, 680, 70, 'Takes roof water and slows it before it leaves the site.', 1]] },
+  { id: 'market-pavilion', model: 'market', name: 'Market pavilion', type: 'Commerce', brief: 'A shared trading hall that stays shaded, ventilated and easy to clean.', challenge: 'Enclosed stalls hold heat and smoke, and open ground turns to mud.', response: ['One large roof, with walls left mostly open', 'A raised vent above the main aisle', 'A hard plinth above surface water', 'Food stalls grouped where smoke can escape'],
+    rooms: [['Fresh produce', 20, 20, 330, 170, 'On the breezy edge, where food stays cooler.'], ['Dry goods', 370, 20, 330, 170, 'Raised on a plinth, away from splashing water.'], ['Main aisle', 20, 190, 680, 100, 'Wide enough for carts, under the roof vent.', 1], ['Food stalls', 20, 290, 450, 170, 'Smoke rises to the roof vent and out.'], ['Stores', 490, 290, 210, 170, 'Water and lockable storage sit together.']] },
+]
